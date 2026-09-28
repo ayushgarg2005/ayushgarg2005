@@ -1,6 +1,6 @@
 <h1 align="center">Hi there 👋, I'm Ayush Garg</h1>
 
-<h3 align="center">Full-Stack Developer | Competitive Programmer | B.Tech CSE @ NSUT</h3>
+<h3 align="center">Full-Stack Developer | Generative AI  | Competitive Programmer | B.Tech CSE @ NSUT</h3>
 
 <!-- Dynamic Typing Effect -->
 <p align="center">
