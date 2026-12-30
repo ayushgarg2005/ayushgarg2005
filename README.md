@@ -60,21 +60,23 @@
 
 ### 🚀 Featured Projects
 
-#### 💬 [Real-Time Chat Application](#)
-*An event-driven social platform designed for high performance and reliability.*
-- **Architecture:** Node.js, React.js, Redis, Kafka, PostgreSQL, Docker
-- **Key Features:** Real-time messaging with sub-100ms delivery via WebSockets (ws), Kafka async pipeline to decouple message ingestion and prevent DB latency loss, and Redis Pub/Sub for cross-server routing and sliding-window rate limiting.
-- **AI Integration:** Built-in Gemini 2.0 Flash chatbot integrated via LangChain with durable ConversationBufferMemory across microservice restarts.
+#### 📄 [Evidentia](https://github.com/ayushgarg2005/PDF-Chatbot)
+*A page-aware PDF question-answering system for text, charts, diagrams, and scanned documents.*
+- **Architecture:** Docling, Qdrant, LangChain, Groq, Streamlit, BGE-M3, and Kaggle T4
+- **Key Features:** Hybrid dense and BM25 retrieval, vision-based page reasoning, page-level citations, figure cropping, long-term chat memory, and vector-region detection for PDF drawings
+- **Scale:** Supports up to 5 PDFs per upload, 50 MB per PDF, and 300 pages per upload
 
-#### 🍔 [Vingo Food Delivery Platform](#)
-*A multi-tenant e-commerce ecosystem supporting Customers, Shop Owners, and Delivery Personnel.*
-- **Architecture:** React.js, Node.js, MongoDB, Redux Toolkit, Firebase
-- **Key Features:** Firebase OAuth authentication for multi-role workflows, and an end-to-end media pipeline utilizing Multer and Cloudinary for asset storage and rendering.
+#### 🎬 [AI Video Assistant](https://github.com/ayushgarg2005/AI-Video-Assistant)
+*An AI meeting assistant that turns YouTube videos and local audio or video files into searchable knowledge.*
+- **Architecture:** Python, Streamlit, OpenAI Whisper, LangChain, Mistral, ChromaDB, and Hugging Face embeddings
+- **Key Features:** Transcription, English and Hinglish support, meeting summaries, titles, action items, key decisions, open questions, and conversational RAG
+- **Output:** Generates structured summaries and lets users chat directly with the processed meeting or video content
 
-#### 📚 [Course-Selling Platform](#)
-*A scalable full-stack application for online course creation and video-content delivery.*
-- **Architecture:** MERN Stack, JWT
-- **Key Features:** Role-Based Access Control (RBAC) middleware for granular API protection, context API for global auth state.
+#### 🖼️ [Image Captioning Model](https://github.com/ayushgarg2005/Image-Captioning-Model)
+*An attention-based PyTorch model that generates natural-language captions for images.*
+- **Architecture:** ResNet-18, Bahdanau attention, LSTM, PyTorch, and the Flickr8k dataset
+- **Key Features:** 49-region spatial feature extraction, attention-weight generation, caption visualization, and vocabulary filtering
+- **Training:** Uses 8,091 Flickr8k images with 15 epochs, 32-sample batches, and a frozen pretrained encoder
 ---
 
 ### 🏆 Academic Achievements
